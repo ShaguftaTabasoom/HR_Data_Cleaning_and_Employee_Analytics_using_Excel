@@ -1,0 +1,42 @@
+﻿EmployeeID,FirstName,LastName,EmployeeName,DateOfBirth,DOB_Missing_Flag,Age,Gender,Department,Position,Salary,Salary_Imputed,Salary_Source,StartDate,EndDate,Tenure_Years,Status,Tenure_months_Years
+E001,Aarav,Sharma,Aarav Sharma,1996-04-12,Available,29,Male,IT,Data Analyst,55000.00,55000.00,Actual,2021-06-15,,4,Active,4 yrs 5mon
+E002,Priya,Verma,Priya Verma,1992-09-08,Available,33,Female,HR,HR Executive,60000.00,60000.00,Actual,2019-03-10,,6,Active,6 yrs 9mon
+E003,Rahul,Mehta,Rahul Mehta,1998-01-21,Available,27,Male,Finance,Junior Accountant,42000.00,42000.00,Actual,2023-01-05,,2,Active,2 yrs 11mon
+E004,Ananya,,Ananya ,1995-07-19,Available,30,Female,Marketing,SEO Specialist,52000.00,52000.00,Actual,2020-09-21,,5,Active,5 yrs 2mon
+E005,Vikram,Singh,Vikram Singh,1989-02-14,Available,36,Male,Sales,Sales Manager,75000.00,75000.00,Actual,2018-04-18,,7,Active,7 yrs 7mon
+E006,Neha,Kapoor,Neha Kapoor,2000-11-30,Available,25,Female,IT,Data Analyst Intern,25000.00,25000.00,Actual,2024-02-01,,1,Active,1 yrs 10mon
+E007,Arjun,Patel,Arjun Patel,1993-05-06,Available,32,Male,Operations,Operations Lead,68000.00,68000.00,Actual,2017-11-12,,8,Active,8 yrs 1mon
+E008,Sneha,Joshi,Sneha Joshi,,Missing,,Female,Finance,Financial Analyst,54000.00,54000.00,Actual,2021-08-02,,4,Active,4 yrs 4mon
+E009,Rohit,Agarwal,Rohit Agarwal,1990-03-10,Available,35,Male,IT,Software Engineer,82000.00,82000.00,Actual,2016-05-19,,9,Active,9 yrs 6mon
+E010,Kavya,Nair,Kavya Nair,1994-12-01,Available,31,Female,HR,Talent Acquisition Specialist,58000.00,58000.00,Actual,2019-07-01,,6,Active,6 yrs 5mon
+E011,Amit,Kumar,Amit Kumar,1983-06-25,Available,42,Male,Finance,Finance Manager,95000.00,95000.00,Actual,2014-02-14,,11,Active,11 yrs 10mon
+E012,Pooja,Malhotra,Pooja Malhotra,1996-09-13,Available,29,Female,Marketing,Content Strategist,48000.00,48000.00,Actual,2022-01-10,,3,Active,3 yrs 11mon
+E013,Suresh,Reddy,Suresh Reddy,1988-04-03,Available,37,Male,Operations,Process Manager,72000.00,72000.00,Actual,2015-10-03,,10,Active,10 yrs 2mon
+E014,Meenal,Gupta,Meenal Gupta,1999-02-22,Available,26,Female,IT,Data Engineer,,56500.00,Imputed,2023-06-20,,2,Active,2 yrs 5mon
+E015,Kunal,Bansal,Kunal Bansal,1991-07-09,Available,34,Male,Sales,Account Executive,64000.00,64000.00,Actual,2020-02-17,,5,Active,5 yrs 9mon
+E016,Ritu,Saxena,Ritu Saxena,1986-11-18,Available,39,Female,HR,HR Manager,88000.00,88000.00,Actual,2013-09-25,,12,Active,12 yrs 2mon
+E017,Aditya,Chopra,Aditya Chopra,1995-10-07,Available,30,Male,IT,Business Analyst,60000.00,60000.00,Actual,2021-11-08,,4,Active,4 yrs 1mon
+E018,Simran,Kaur,Simran Kaur,1998-02-03,Available,27,Female,Finance,Audit Associate,45000.00,45000.00,Actual,2022-07-14,2023-12-31,1,Exited,1 yrs 5mon
+E019,Nikhil,Jain,Nikhil Jain,1990-06-15,Available,35,Male,Marketing,Marketing Manager,70000.00,70000.00,Actual,2018-12-01,,7,Active,7 yrs 0mon
+E020,Isha,Arora,Isha Arora,2001-08-25,Available,24,Female,HR,HR Intern,22000.00,22000.00,Actual,2024-01-15,,1,Active,1 yrs 10mon
+E021,Manish,Thakur,Manish Thakur,1979-03-11,Available,46,Male,Operations,Plant Head,105000.00,105000.00,Actual,2010-04-09,,15,Active,15 yrs 8mon
+E022,Alisha,Roy,Alisha Roy,1993-09-19,Available,32,Female,IT,UI/UX Designer,58000.00,58000.00,Actual,2020-06-11,,5,Active,5 yrs 6mon
+E023,Deepak,Yadav,Deepak Yadav,1997-01-05,Available,28,Male,Sales,Sales Executive,48000.00,48000.00,Actual,2022-03-18,2023-05-10,1,Exited,1 yrs 1mon
+E024,Payal,Mishra,Payal Mishra,1989-12-02,Available,36,Female,Finance,Tax Consultant,65000.00,65000.00,Actual,2019-01-07,,6,Active,6 yrs 11mon
+E025,Sanjay,Khanna,Sanjay Khanna,1985-05-30,Available,40,Male,IT,Project Manager,90000.00,90000.00,Actual,2015-08-23,,10,Active,10 yrs 3mon
+E026,Shalini,Bose,Shalini Bose,1996-07-18,Available,29,Female,Marketing,Social Media Analyst,47000.00,47000.00,Actual,2021-05-04,,4,Active,4 yrs 7mon
+E027,Ravi,Malik,Ravi Malik,1982-10-14,Available,43,Male,HR,Compliance Officer,86000.00,86000.00,Actual,2012-02-28,,13,Active,13 yrs 9mon
+E028,Tanya,Sen,Tanya Sen,1999-04-01,Available,26,Female,IT,QA Analyst,43000.00,43000.00,Actual,2023-04-10,,2,Active,2 yrs 8mon
+E029,Akash,Pandey,Akash Pandey,1995-01-27,Available,30,Male,Finance,Budget Analyst,56000.00,56000.00,Actual,2020-10-16,,5,Active,5 yrs 1mon
+E030,Nisha,Lal,Nisha Lal,1991-06-09,Available,34,Female,Operations,Logistics Manager,67000.00,67000.00,Actual,2017-06-30,,8,Active,8 yrs 5mon
+E031,Harsh,Vohra,Harsh Vohra,2000-02-19,Available,25,Male,IT,Data Analyst Intern,24000.00,24000.00,Actual,2024-03-01,,1,Active,1 yrs 9mon
+E032,Divya,Sood,Divya Sood,1987-08-23,Available,38,Female,Sales,Regional Sales Head,92000.00,92000.00,Actual,2014-09-12,,11,Active,11 yrs 3mon
+E033,Prakash,Menon,Prakash Menon,1984-11-02,Available,41,Male,Finance,Controller,98000.00,98000.00,Actual,2013-01-20,,12,Active,12 yrs 10mon
+E034,Kirti,Goyal,Kirti Goyal,1997-03-14,Available,28,Female,HR,Recruitment Analyst,46000.00,46000.00,Actual,2022-06-05,,3,Active,3 yrs 6mon
+E035,Mohit,Sethi,Mohit Sethi,1990-09-08,Available,35,Male,IT,DevOps Engineer,78000.00,78000.00,Actual,2018-11-29,,7,Active,7 yrs 0mon
+E036,Anjali,Das,Anjali Das,1993-12-17,Available,31,Female,Marketing,Brand Manager,69000.00,69000.00,Actual,2019-04-22,,6,Active,6 yrs 7mon
+E037,Ramesh,Pillai,Ramesh Pillai,1980-01-26,Available,45,Male,Operations,Quality Head,102000.00,102000.00,Actual,2011-07-18,,14,Active,14 yrs 4mon
+E038,Pallavi,Chandra,Pallavi Chandra,1996-05-11,Available,29,Female,Finance,Cost Analyst,52000.00,52000.00,Actual,2021-09-14,,4,Active,4 yrs 3mon
+E039,Vivek,Arun,Vivek Arun,1989-09-29,Available,36,Male,Sales,Channel Manager,76000.00,76000.00,Actual,2016-12-06,,9,Active,9 yrs 0mon
+E040,Monika,Bhatt,Monika Bhatt,1999-11-03,Available,26,Female,HR,HR Coordinator,38000.00,38000.00,Actual,2023-02-11,,2,Active,2 yrs 10mon
+,,,,,,,,,,,,,,,,,
